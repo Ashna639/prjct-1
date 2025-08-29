@@ -1,0 +1,230 @@
+body{
+    min-height: 100vh; 
+    flex-direction: column;
+    gap: 10px;
+}
+nav{
+    background-color: rgb(212, 154, 77);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    row-gap: 30px;
+}
+li{
+    list-style-type: none;
+    display: inline;
+    margin: 10px 20px;
+    font-size: large;
+    font-weight: bold;
+}
+li a{
+    text-decoration: none;
+    color: white;
+}
+.hero{
+    flex: 30;
+    width: 100%;
+    min-height: 85vh;
+    background-image: url("./images/pexels-ravikant-14153670\ \(1\).jpg");
+    background-size:cover;
+    background-position: 50%;
+    background-repeat: no-repeat;
+    position: relative;
+}
+.hero img{
+    width: 200px;
+    height: 200px;
+    position: absolute;
+    right: 0;
+}
+
+.hero h1,p{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.hero h1{
+    color: orange;
+}
+.hero p{
+    color: green;
+}
+
+.welcome{
+    width: 40%;
+    height: fit-content;
+    background-color: rgb(238, 236, 245);
+    position: absolute;
+    right: 20%;
+    top: 30%;
+    padding: 0px 10px;
+    opacity: 80%;
+}
+@media(max-width:675px){
+    .hero img{
+        height: 100px; 
+        width: 100px; 
+    }
+}
+
+.places{
+    min-height: 100vh;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-rows: 1fr 1fr;
+    grid-template-areas: 'box1 box2 box3' 'box4 box5 box6';
+    row-gap: 20px;
+    column-gap: 20px;
+    padding: 20px;
+}
+.places button:hover{
+    background-color: white;
+    color: brown;
+    transform: scale(1.05);
+    border-radius: 15px;
+    box-shadow: 2px 2px 10px silver;
+}
+.places .box1{
+    grid-area: box1;
+    background-color: white;
+    border-radius: 6px;
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: 1fr 3fr 3fr;
+}
+.places .box2{
+    grid-area: box2;
+    background-color:white;
+    border-radius: 6px;
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: 1fr 3fr 3fr;
+}
+.places .box3{
+    grid-area: box3;
+    background-color:white;
+    border-radius: 6px;
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: 1fr 3fr 3fr;
+}
+.places .box4{
+    grid-area: box4;
+    background-color: white;
+    border-radius: 6px;
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: 1fr 3fr 3fr;
+}
+.places .box5{
+    grid-area: box5;
+    background-color: white;
+    border-radius: 6px;
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: 1fr 3fr 3fr;
+}
+.places .box6{
+    grid-area: box6;
+    background-color: white;
+    border-radius: 6px;
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: 1fr 3fr 3fr;
+}
+@media(min-width:675px){
+    .places{
+        min-height: 150vh;
+    }
+}
+@media(max-width: 500px){
+    .places{
+         grid-template-columns: 1fr;
+        grid-template-rows: 1fr 1fr 1fr 1fr 1fr 1fr;
+        grid-template-areas: 'box1' 'box2' 'box3' 'box4' 'box5' 'box6' ;
+    }
+}
+
+button img{
+    width: 100%;
+    height: 100%;
+}
+
+footer{
+    background-color: gray;
+    padding: 20px;
+}
+footer h2{
+    text-align: center;
+}
+
+footer .imgbox{
+    display: flex;
+    justify-content: center;
+    width: 100%;
+}
+
+
+.contact{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    gap: 50px;
+}
+
+.contact h1{
+    color: orangered;
+}
+.details{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    width: 100%;
+}
+.details input{
+    display: flex;
+    width: 100%;
+    padding: 20px;
+    border: 3px solid green;
+}
+.details label{
+    color: blue;
+}
+
+@media(min-width:670px){
+    .contact{
+        flex-direction: row;
+        justify-content: center;
+        align-items: center;
+    }
+    .contact h1{
+        flex: 1;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+    .details{
+        flex: 2;
+        padding: 0;
+    } 
+}
+
+@media(min-width:670px){
+    .details div{
+        display: flex;
+        gap: 30px;
+    }
+    .details div input{
+       min-width: 500px;
+    }
+    .details div label{
+        font-size: larger;
+        display: flex;
+        align-items: center;
+    }
+}
